@@ -1,0 +1,206 @@
+/* THEME OVERRIDE: primer 60% putih, sekunder 30% #0046FF, aksen 10% #00C853 */
+:root {
+  --theme-primary: rgba(255,255,255,0.6);
+  --theme-secondary: #0046FF;
+  --theme-accent: #00C853;
+  --theme-surface: rgba(255,255,255,0.9);
+  --theme-on-secondary: #ffffff;
+}
+
+body {
+  background-color: var(--theme-primary) !important;
+  color: #111827 !important;
+}
+
+.navbar, .header, .tab.active, .accordion-button:not(.collapsed), .card-body h5, .tutorial-item h6 {
+  background: var(--theme-secondary) !important;
+  color: var(--theme-on-secondary) !important;
+}
+
+.accent, .badge, .tutorial-icon {
+  background: var(--theme-accent) !important;
+  color: #fff !important;
+}
+
+/* bantuan.css - Gaya khusus untuk halaman bantuan */
+
+/* Gaya untuk tutorial items */
+.tutorial-item {
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f8f9fa;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.tutorial-item:hover {
+  background: #e9ecef;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.tutorial-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.tutorial-item h6 {
+  color: #3b5998;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.tutorial-item p {
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Gaya untuk accordion FAQ */
+.accordion-item {
+  border: 1px solid #e0e4ea;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.accordion-button {
+  background: #f8f9fa;
+  border: none;
+  font-weight: 600;
+  color: #333;
+  padding: 15px 20px;
+  transition: all 0.3s;
+}
+
+.accordion-button:not(.collapsed) {
+  background: #3b5998;
+  color: white;
+  box-shadow: none;
+}
+
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgba(59, 89, 152, 0.25);
+}
+
+.accordion-body {
+  background: white;
+  padding: 20px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Gaya untuk kontak support */
+.list-unstyled li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+}
+
+.list-unstyled li:last-child {
+  border-bottom: none;
+}
+
+.list-unstyled li::before {
+  content: '';
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  display: inline-block;
+}
+
+/* Gaya untuk tips penggunaan */
+.mt-4 h6 {
+  color: #3b5998;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.mt-4 .list-unstyled li {
+  padding: 5px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Gaya untuk card kontak */
+.card-body h5 {
+  color: #3b5998;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.card-body p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* Animasi untuk card */
+.card {
+  transition: all 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+/* Gaya untuk video tutorial section */
+.tutorial-section {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 12px;
+  padding: 30px;
+  margin-top: 20px;
+}
+
+/* Responsif untuk mobile */
+@media (max-width: 768px) {
+  .tutorial-item {
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .tutorial-icon {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+  
+  .accordion-button {
+    padding: 12px 15px;
+    font-size: 14px;
+  }
+  
+  .accordion-body {
+    padding: 15px;
+    font-size: 14px;
+  }
+  
+  .list-unstyled li {
+    padding: 6px 0;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .tutorial-section {
+    padding: 20px;
+  }
+  
+  .tutorial-item {
+    padding: 12px;
+  }
+  
+  .tutorial-icon {
+    font-size: 32px;
+  }
+  
+  .card-body {
+    padding: 15px;
+  }
+  
+  .accordion-button {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}

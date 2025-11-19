@@ -1,0 +1,103 @@
+h1 {
+  text-align: center;
+  color: #333;
+  text-transform: uppercase;
+  font-style: italic;
+  font-size: 60px;
+  font-weight: 700;
+  margin: 10px;
+}
+
+body {
+  background-color: aliceblue;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.sign-user {
+  max-width: 400px;
+  margin: auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.logo-detail {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+}
+
+.logo-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+}
+
+h3 {
+  text-align: center;
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+p {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-control {
+  width: 93%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 3px #6c63ff55;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #000;
+}
+
+.text-center {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.text-primary {
+  color: #007bff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.text-primary:hover {
+  text-decoration: underline;
+}
